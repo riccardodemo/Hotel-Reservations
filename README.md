@@ -1,5 +1,12 @@
 # Hotel Booking Cancellation Predictor
 
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Framework](https://img.shields.io/badge/Framework-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![ML](https://img.shields.io/badge/ML-XGBoost-189FDD?logo=xgboost&logoColor=white)
+![Explainability](https://img.shields.io/badge/Explainability-SHAP-8A2BE2)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4+-F7931E?logo=scikitlearn&logoColor=white)
+![Tests](https://img.shields.io/badge/Tests-pytest-0A9EDC?logo=pytest&logoColor=white)
+
 An end-to-end machine learning project that predicts hotel booking cancellations and quantifies their economic impact. Built with XGBoost, explained with SHAP, and deployed as an interactive Streamlit web app.
 
 ---
